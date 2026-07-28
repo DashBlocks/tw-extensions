@@ -247,10 +247,6 @@
                 type: Scratch.ArgumentType.STRING,
                 menu: "targets",
               },
-              NAME: {
-                type: Scratch.ArgumentType.STRING,
-                defaultValue: "my video",
-              },
             },
           },
           {
@@ -737,5 +733,7 @@
     }
   }
 
-  Scratch.extensions.register(new Video());
+  const extension = new Video();
+  Scratch.extensions.register(extension);
+  Scratch.vm.runtime.ext_lmsVideo = extension;
 })(Scratch);
